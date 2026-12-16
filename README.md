@@ -9,7 +9,7 @@ Lithium-sulfur (Li-S) batteries offer a theoretical energy density of **2,600 Wh
 * **Thermal & Textural Characterization:** Executed **Thermogravimetric Analysis (TGA)** to identify the `200–350°C` hemicellulose/starch devolatilization window (`284°C` dTG peak) and performed **$\text{N}_2$ physisorption (BET/BJH)** analysis at `77 K` to guide electrode sample selection.
 
 ## 3. Key Scientific Finding: The Textural Architecture Paradox
-![Uploading Gemini_Generated_Image (3).jpeg…]()
+
 
 
 While $\text{KOH}$ activation (`1:1`, Sample `A2`) maximized specific surface area (**`724.95 m²/g`**) with narrow micropores (`2.15 nm`), **$\text{ZnCl}_2$ activation at `400°C` (`1:1`, Sample `AA`)** achieved superior electrochemical durability despite a much lower BET surface area (**`4.38 m²/g`**):
