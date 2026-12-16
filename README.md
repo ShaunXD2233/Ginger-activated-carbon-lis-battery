@@ -1,14 +1,4 @@
-# Ginger-activated-carbon-lis-battery
-HKUST Final Year Project
 
----
-
-## 仓库三：生姜衍生分级多孔活性炭在锂硫电池中的应用（HKUST 毕业设计 `ginger-activated-carbon-lis-battery`）
-
-*   **配套图表：** 请将上方生成的 **`fig3_fyp_ginger_lis_battery.png`** 保存至 `diagrams/fig3_fyp_ginger_lis_battery.png`（左图展示不同活化剂与温度下 350 圈充放电循环容量衰减对比，右图揭示比表面积与孔径结构的“构效悖论”及工业化成本降幅）[cite: 92, 101, 105, 116]。
-*   **结构化 `README.md`（直接复制）：**
-
-```markdown
 # Ginger-Derived Activated Carbon (GAC) as a Sustainable Sulfur Host for Lithium-Sulfur Batteries
 
 ## 1. Project Overview
